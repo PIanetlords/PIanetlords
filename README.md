@@ -37,4 +37,4 @@ $\color{#ff97e8}{\textsf{pple i}}$ $\color{#e0c0ff}{\textsf{want them}}$  $\colo
 
 ![gif alt](https://imagepaste.org/v/3a3kdamc.gif)
 
- [atabook](https://doI9hin.atabook.org/) . [strawpage](https://melloyay.straw.page) [tree](https://decomytree.net/t/jUeeD6)
+ [atabook](https://doI9hin.atabook.org/) . [strawpage](https://melloyay.straw.page) . [tree](https://decomytree.net/t/jUeeD6)
