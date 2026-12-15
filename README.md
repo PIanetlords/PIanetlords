@@ -1,5 +1,4 @@
 
-![gif alt](https://github.com/PIanetlords/planetlord/blob/main/%D8%AA%D9%86%D8%B2%D9%8A%D9%84%20(1).gif?raw=true)
 <details><summary> $\color{#ffd1fd}{\textsf{pt rewards !}}$ </summary>
 
 [pt-of-forsaken](https://github.com/pt-of-forsaken)$\color{#e3c1e9}{\textsf{'s}}$ $\color{#e3c1e9}{\textsf{brighteyes !}}$ 
@@ -16,7 +15,7 @@
  
 <img src="https://github.com/PIanetlords/planetlord/blob/main/Planetlord_C_-removebg-preview.png?raw=true" width="250" height="330">
 
-
+![img](https://github.com/PIanetlords/mapicc-my-chestplate/blob/main/Untitled84_20261211205614.webp?raw=true)
 
 $\color{#f1d1e2}{\textsf{mello .}}$ $\color{#f986ff}{\textsf{avery "}}$
 $\color{#e0c0ff}{\textsf{c+h}}$  $\color{#ffc0fe}{\textsf{enc !}}$
