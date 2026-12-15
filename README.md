@@ -15,7 +15,6 @@
  
 <img src="https://github.com/PIanetlords/mapicc-my-chestplate/blob/main/Untitled84_20261211205614.webp?raw=true" width="230" height="360">
 
-![img](https://github.com/PIanetlords/mapicc-my-chestplate/blob/main/Untitled84_20261211205614.webp?raw=true) 
 
 $\color{#f1d1e2}{\textsf{mello .}}$ $\color{#f986ff}{\textsf{avery "}}$
 $\color{#e0c0ff}{\textsf{c+h}}$  $\color{#ffc0fe}{\textsf{enc !}}$
