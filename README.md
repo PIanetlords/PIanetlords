@@ -24,7 +24,7 @@
 $\color{#f1d1e2}{\textsf{mello .}}$ $\color{#f986ff}{\textsf{avery "}}$
 $\color{#e0c0ff}{\textsf{c+h}}$  $\color{#ffc0fe}{\textsf{enc !}}$
 
-![img](https://github.com/PIanetlords/mapicc-my-chestplate/blob/main/purple%20rentry%20bar.png?raw=true)
+<img src="https://github.com/PIanetlords/mapicc-my-chestplate/blob/main/purple%20rentry%20bar.png?raw=true" width="300" height="120">
 
 
 <details><summary> $\color{#ffd1fd}{\textsf{oomfs!}}$ </summary>
