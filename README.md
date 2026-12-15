@@ -13,7 +13,7 @@
  </p>
  </details>
  
-<img src="https://github.com/PIanetlords/mapicc-my-chestplate/blob/main/Untitled84_20261211205614.webp?raw=true" width="600" height="330">
+<img src="https://github.com/PIanetlords/mapicc-my-chestplate/blob/main/Untitled84_20261211205614.webp?raw=true" width="230" height="360">
 
 ![img](https://github.com/PIanetlords/mapicc-my-chestplate/blob/main/Untitled84_20261211205614.webp?raw=true) 
 
