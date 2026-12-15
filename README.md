@@ -12,12 +12,19 @@
 [pt-of-christmas](https://github.com/pt-of-christmas) $\color{#f986ff}{\textsf{on}}$ $\color{#f1d1e2}{\textsf{the nice}}$ $\color{#f190c4}{\textsf{list  !}}$
  </p>
  </details>
+
+ ![img](https://github.com/PIanetlords/mapicc-my-chestplate/blob/main/%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%AB%20%F0%9D%97%81%F0%9D%96%BE%20%E1%B5%97%CA%B0%E1%B5%89%CA%B8%20r%CE%BFm%F0%9D%96%BA%E1%A5%92%E2%85%B0%F0%9D%96%BA%E1%A5%92%20%F0%9D%9A%9D%F0%9D%9A%9B%F0%9D%9A%8A%F0%9D%9A%97%F0%9D%9A%9C%20%E1%B5%83%CA%B3%E1%B5%92%E1%B5%83%E1%B6%9C%E1%B5%89%20_%E1%90%9F.png?raw=true)
+
  
 <img src="https://github.com/PIanetlords/mapicc-my-chestplate/blob/main/Untitled84_20261211205614.webp?raw=true" width="230" height="360">
 
 
+
+
 $\color{#f1d1e2}{\textsf{mello .}}$ $\color{#f986ff}{\textsf{avery "}}$
 $\color{#e0c0ff}{\textsf{c+h}}$  $\color{#ffc0fe}{\textsf{enc !}}$
+
+![img](https://github.com/PIanetlords/mapicc-my-chestplate/blob/main/purple%20rentry%20bar.png?raw=true)
 
 
 <details><summary> $\color{#ffd1fd}{\textsf{oomfs!}}$ </summary>
